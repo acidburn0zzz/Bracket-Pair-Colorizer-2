@@ -168,10 +168,10 @@
         "@types/json5": "0.0.30",
         "@types/mocha": "^2.2.32",
         "@types/node": "^6.0.117",
-        "mocha": "^2.3.3",
-        "tslint": "^4.5.1",
+        "mocha": "^12.0.3",
+        "tslint": "^5.20.1",
         "typescript": "^2.9.2",
-        "vscode": "^1.1.21"
+        "vscode": "^1.1.37"
     },
     "repository": {
         "type": "git",
@@ -180,7 +180,7 @@
     "license": "SEE LICENSE IN LICENSE.md",
     "dependencies": {
         "escape-html": "^1.0.3",
-        "json5": "^2.1.0",
+        "json5": "^2.2.2",
         "vscode-uri": "^1.0.6"
     }
 }
